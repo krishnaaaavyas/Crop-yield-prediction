@@ -1,0 +1,83 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+eggs/
+sdist/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Environments
+.env/
+venv/
+venv_*/
+env/
+env_*/
+.venv/
+myenv/
+pip-log.txt
+
+# Editors and IDEs
+# VSCode
+.vscode/
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+# Vim
+*.swp
+*.swo
+# Emacs
+#*~
+#*#
+
+# Jupyter Notebook
+.ipynb_checkpoints
+# This can be enabled if you want to ignore all ipynb files
+# *.ipynb
+
+# OS generated files
+.DS_Store
+.directory
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Database
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Data files (optional, but recommended for large or sensitive data)
+# Use this if you are keeping your raw data files separate from the code
+# /data/
+# /input/
+# /output/
+# /models/
+# temp/
+# *.csv
+# *.txt
+# *.json
+# *.xml
+
+# Credentials and sensitive information
+# These should never be committed to a public repository
+.env
+*.key
+*.pem
+*.p12
+*.cer
+*.crt
+credentials.json
